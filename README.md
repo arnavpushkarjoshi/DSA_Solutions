@@ -7,4 +7,12 @@ A collection of my solutions to Data Structures and Algorithms problems, solved 
 |  |
 | ------- |
 | [2235-add-two-integers](https://github.com/arnavpushkarjoshi/DSA_Solutions/tree/master/2235-add-two-integers) |
+## Array
+|  |
+| ------- |
+| [1929-concatenation-of-array](https://github.com/arnavpushkarjoshi/DSA_Solutions/tree/master/1929-concatenation-of-array) |
+## Simulation
+|  |
+| ------- |
+| [1929-concatenation-of-array](https://github.com/arnavpushkarjoshi/DSA_Solutions/tree/master/1929-concatenation-of-array) |
 <!---LeetCode Topics End-->
